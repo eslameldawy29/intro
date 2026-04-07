@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>موقعي الشخصي</title>
+</head>
+<body>
+  <h1>أهلاً بيكم في موقع إسلام</h1>
+  <p>هنا هتلاقوا أعمالي وملفاتي.</p>
+</body>
+</html>
